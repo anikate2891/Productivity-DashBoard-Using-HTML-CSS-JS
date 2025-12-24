@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Activity</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <link rel="shortcut icon" href="https://img.icons8.com/plasticine/100/task.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <nav>
+            <div class="nav-in">
+                <h2>Productivity DashBoard</h2>
+                <div class="theme"> <input type="text" placeholder="Enter your City" class="userweather" id="myInput"> </div>
+            </div>  
+        </nav>
+        <section class="allElems">
+            <header>
+                <div class="header1">
+                    <h2>25 March, 2025</h2>
+                    <h1>Sunday, 8:00pm</h1>
+                    <h4>Kolkata WB</h4>
+                </div>
+                <div class="header2">
+                    <h2></h2>
+                    <h4></h4>
+                    <h3 class="Precipitation">Precipitation: 0%</h3>
+                    <h3 class="humidity">Humidity: 74%</h3>
+                    <h3 class="wind">Wind: 6 km/h</h3>  
+                </div>
+                
+            </header>
+
+            <div class="allFeture">
+            <div class="todo elem" id="0">
+                <img src="https://plus.unsplash.com/premium_photo-1706191097326-cd317671d1fb?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                <h4>To do List</h4>
+            </div>
+            <div class="Planner elem" id="1">
+                <img src="https://images.unsplash.com/photo-1578909196400-59f8f8156a05?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""> 
+                <h4>Daily Planner</h4>
+            </div>
+            <div class="Motiv elem" id="2">
+                <img src="https://images.unsplash.com/photo-1606607291535-b0adfbf7424f?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""> 
+                <h4>Quotes</h4>
+            </div>
+            <div class="Promo elem" id="3">
+                <img src="https://images.unsplash.com/photo-1681459876999-4f6cd1164e4c?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""> 
+                <h4>Time Tracker</h4>
+            </div>
+            <div class="goals elem" id="4">
+                <img src="https://images.unsplash.com/photo-1706374503312-7a4a4c030d2d?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""> 
+                <h4>Goals</h4>
+            </div>
+            </div>
+        </section>
+
+        <section class="fullElem todo-fullpage" >
+            <h2>Your Personalised ToDo List</h2>
+
+            <div class="todo-container">
+                <div class="addtask">
+                    <form>
+                        <input type="text" placeholder="Enter Task">
+                        <textarea name="" placeholder="Enter Details" id=""></textarea>
+                        <button>Add Task</button>
+                    </form>
+                </div>
+                <div class="alltask"></div>
+            </div>
+            <button class="close" id="0">Close</button>
+        </section>
+
+        <section class="fullElem plan-fullpage" >
+            <h2>Plan Your Full Day Here</h2>
+            <button class="close" id="1">Close</button>
+            <div class="day-planner">
+                <div class="day-planner-timer">
+                    <p>6:00 - 7:00</p>
+                    <input type="text" placeholder="...">
+                </div> 
+            </div>
+        </section>
+
+        <section class="fullElem motivation-fullpage" >
+            <button class="close" id="2">Close</button>
+            <div class="motivation-container">
+                <div class="motivation-wapper">
+                    <img src="/img/icons8-get-quote-100.png" alt="">
+                    <div class="motivation1">
+                        <h2>Quote of The Day</h2>
+                    </div>
+                    <div class="motivation2">
+                        <h1></h1>
+                    </div>
+                    <div class="motivation3">
+                        <h2></h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="fullElem timetracker-fullpage" >
+            <h2>Work With Me!</h2>
+            <button class="close" id="3">Close</button>
+            <h4 class="session">Work Session</h4>
+            <div class="promo-timer">
+                <h1>60:00</h1>
+                <button class="start-btn">START</button>
+                <button class="pause-btn">Pause</button>
+                <button class="reset-btn">Reset</button>
+            </div>
+        </section>
+<!-- Present -->
+        <section class="fullElem goals-fullpage" >
+            <h2>Your Life Goals</h2>
+            <button class="close" id="4">Close</button>
+            <button class="close" id="addgoal">Add <i class="ri-add-circle-line"></i></button>
+            <div class="listofgoals">
+                <!-- <div class="goal">
+                    <h2 class="subofgoals">Buying GT-350</h2>
+                    <h3>Buy your dream bike with in 2027</h3>
+                </div>
+                <div class="goal">
+                    <h2 class="sub">Buying GT-350</h2>
+                    <h3 class="des">Buy your dream bike with in 2027</h3>
+                </div>   -->
+                <div class="addnewgoal">
+                    <h2>Subject: </h2>
+                    <textarea name="" id="" class="subject" placeholder="Enter Topic"></textarea>
+                    <h2>Small Description: </h2>
+                    <textarea name="" id="" class="description" placeholder="Beief Details"></textarea>
+                    <button class="submitBtn">Submit</button>
+                    <button class="crossBtn" ><i class="ri-close-circle-line" placace></i></button>
+                </div>  
+            </div>
+        </section>
+
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
